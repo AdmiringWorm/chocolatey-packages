@@ -6,13 +6,13 @@ The embedded software have been downloaded from the listed download
 location on <https://release.tinymediamanager.org>
 and can be verified by doing the following:
 
-1. Download the following <https://release.tinymediamanager.org/v5/dist/tinyMediaManager-5.3.5-windows-amd64.zip>
+1. Download the following <https://release.tinymediamanager.org/v5/dist/tinyMediaManager-5.3.6-windows-amd64.zip>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum: AC9C4014CA906E6AE54B3495A97595939938E23262E829300ABF54AB6BA97546
+  checksum: C6239E36EF2DA367E94522621BA290A96D24874A586E21372CD1CE972108298C
 
 The file 'LICENSE.txt' has been obtained from <https://gitlab.com/tinyMediaManager/tinyMediaManager/-/blob/devel/LICENSE>
