@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>gbm</id>
-    <version>1.4.5</version>
+    <version>1.4.6</version>
     <packageSourceUrl>https://github.com/admiringworm/chocolatey-packages/tree/master/automatic/gbm</packageSourceUrl>
     <owners>AdmiringWorm</owners>
     <title>Game Backup Monitor</title>
@@ -45,24 +45,25 @@ Game Backup Monitor is completely free and open source software.
 
 ### Software Release notes
 
-***New in 1.4.5***
+***New in 1.4.6***
 
 General:
 
-- Fixed an issue with the Ludusavi import that prevented thousands of valid game configurations from being available.	
-- GBM now launches game executables on a separate thread.
-- Added a friendly age descriptor (Ex. 15 minutes ago) to areas where it may be useful.	
-- GBM will no longer attempt to launch games using a "Window Title" configuration when it doesn't have the proper information to do so.
+- The backup confirmation dialog now has the ability to trigger a quick restore of your latest saved game backup.
+	- The confirmation dialog is now "Yes, No, Cancel", Cancel will trigger a quick restore.
+	- There is an additional dialog to confirm the restore in case of misclicks.
+	- Cancel does nothing if no backup exists.
+- Fixed a crash that occurred when a game is detected while the language is set to Japanese.
 
 Windows:
 
 - Updated Components
-	- 7-Zip 25.01 -&gt; 26.02
-	- SQLite 3.50.4 -&gt; 3.53.3
+	- 7-Zip 26.02 -&gt; 26.06
+	- SQLite 3.53.3 -&gt; 3.54.1
 
 The entire version history of GBM releases is available at http://mikemaximus.github.io/gbm-web/versionhistory.html
 
-[![Downloads](https://img.shields.io/github/downloads/MikeMaximus/gbm/v1.4.5/total)](https://github.com/MikeMaximus/gbm/releases/tag/v1.4.5)</releaseNotes>
+[![Downloads](https://img.shields.io/github/downloads/MikeMaximus/gbm/v1.4.6/total)](https://github.com/MikeMaximus/gbm/releases/tag/v1.4.6)</releaseNotes>
   </metadata>
   <files>
     <file src="legal\**" target="legal" />

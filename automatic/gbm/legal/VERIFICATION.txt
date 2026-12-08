@@ -3,19 +3,19 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 The embedded software have been downloaded from the listed download
-location on <https://github.com/MikeMaximus/gbm/releases/tag/v1.4.5>
+location on <https://github.com/MikeMaximus/gbm/releases/tag/v1.4.6>
 and can be verified by doing the following:
 
 1. Download the following:
-  32-Bit software: <https://github.com/MikeMaximus/gbm/releases/download/v1.4.5/GBM.v1.4.5.32-bit.Installer.exe>
-  64-Bit software: <https://github.com/MikeMaximus/gbm/releases/download/v1.4.5/GBM.v1.4.5.64-bit.Installer.exe>
+  32-Bit software: <https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.32-bit.Installer.exe>
+  64-Bit software: <https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.64-bit.Installer.exe>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum32: 337C5EEFE4436AD48E05E660D694FE034FB0C69CC8BAA4299975CFEBF88EE788
-  checksum64: DB1BDD2A8BDA46B34BAA444912E2B69369EE6D524E9D3D22B469E9E075447DE0
+  checksum32: 66DF3EEDBD3015C1E6C10AD2DBF90EABE23FB3CAFC85D9644CD64B79E7EFC0B8
+  checksum64: BB97B94FB549729E7C14A234DD49C0E1ED62FCFB930E2F6762CD1F92D7F3C33A
 
 The file 'LICENSE.txt' has been obtained from <https://github.com/MikeMaximus/gbm/blob/master/LICENSE>
