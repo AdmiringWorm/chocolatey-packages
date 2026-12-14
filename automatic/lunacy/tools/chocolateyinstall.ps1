@@ -3,9 +3,9 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url            = 'https://lcdn.icons8.com/setup/LunacySetup_15.0.exe'
+  url            = 'https://lcdn.icons8.com/setup/LunacySetup_16.0.exe'
   softwareName   = 'Lunacy'
-  checksum       = '0c3f4284c54bd034df52ac932f46fb8d7984fa6f24122e6a5c306503d46f4784c530e4083529266fd266a6b667a0e8fbfca4330b24e3a9de1c0173f6d2bbd5a7'
+  checksum       = 'e39b57d1363b3de05294d7e20eb70c1f4f898c092851914b2b0aa5a702685768e949cd0defa4ee166455194a1f75caf2f3c33dbf81fcfe0b05b629cf2268e372'
   checksumType   = 'sha512'
   silentArgs     = "/VERYSILENT /NORESTART /SUPPRESSMSGBOXES /SP- /LOG=`"$($env:TEMP)\$($env:chocolateyPackageName).$($env:chocolateyPackageVersion).InnoInstall.log`""
   validExitCodes = @(0)
