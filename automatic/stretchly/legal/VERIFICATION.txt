@@ -6,13 +6,13 @@ The embedded software have been downloaded from the listed download
 location on <https://hovancik.net/stretchly/downloads/>
 and can be verified by doing the following:
 
-1. Download the following <https://github.com/hovancik/stretchly/releases/download/v1.19.0/Stretchly-Setup-1.19.0.exe>
+1. Download the following <https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-Setup-1.23.0.exe>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum: 20A2EE5295A8A61E648BE06D971D5A51273C28BDDB41AA8E53E733C57D0B7E4B
+  checksum: 5A0850120F3F69CEDB89D0BA927BE7E7A6967C852CFD0E1891B5B4593020A55E
 
 The file 'LICENSE.txt' has been obtained from <https://github.com/hovancik/stretchly/blob/master/LICENSE>
