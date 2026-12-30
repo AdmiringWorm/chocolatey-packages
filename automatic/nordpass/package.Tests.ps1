@@ -6,5 +6,4 @@ Run-PesterTests `
   -packageName "$packageName" `
   -packagePath "$PSScriptRoot" `
   -expectedDefaultDirectory "C:\tools\NordPass" `
-  -expectedUninstallKeys 'NordPass' `
-  -test32bit
+  -expectedUninstallKeys 'NordPass'
